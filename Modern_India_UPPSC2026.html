@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern India & Freedom Movement — UPPSC 2026</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.2.0/tabler-icons.min.css">
+<style>
+  :root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f5f5f0;
+    --bg-tertiary: #eeede8;
+    --text-primary: #1a1a1a;
+    --text-secondary: #555550;
+    --text-muted: #888780;
+    --border: rgba(0,0,0,0.12);
+    --border-mid: rgba(0,0,0,0.22);
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --purple-50: #EEEDFE;
+    --purple-200: #AFA9EC;
+    --purple-400: #7F77DD;
+    --purple-600: #534AB7;
+    --purple-800: #3C3489;
+    --purple-900: #26215C;
+    --coral-50: #FAECE7;
+    --coral-200: #F0997B;
+    --coral-600: #993C1D;
+    --coral-800: #712B13;
+    --teal-50: #E1F5EE;
+    --teal-600: #0F6E56;
+    --teal-900: #04342C;
+    --amber-50: #FAEEDA;
+    --amber-400: #EF9F27;
+    --amber-600: #854F0B;
+    --amber-900: #412402;
+    --blue-50: #E6F1FB;
+    --blue-600: #185FA5;
+    --blue-800: #0C447C;
+    --green-50: #EAF3DE;
+    --green-600: #3B6D11;
+    --red-50: #FCEBEB;
+    --red-600: #A32D2D;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg-primary: #1e1e1c;
+      --bg-secondary: #252523;
+      --bg-tertiary: #2c2c2a;
+      --text-primary: #f0efe8;
+      --text-secondary: #b0afa8;
+      --text-muted: #777770;
+      --border: rgba(255,255,255,0.10);
+      --border-mid: rgba(255,255,255,0.20);
+      --purple-50: #26215C;
+      --purple-200: #3C3489;
+      --purple-600: #AFA9EC;
+      --purple-800: #CECBF6;
+      --coral-50: #4A1B0C;
+      --coral-600: #F5C4B3;
+      --coral-800: #FAECE7;
+      --teal-50: #04342C;
+      --teal-600: #5DCAA5;
+      --teal-900: #E1F5EE;
+      --amber-50: #412402;
+      --amber-600: #FAC775;
+      --amber-900: #FAEEDA;
+      --blue-50: #042C53;
+      --blue-600: #85B7EB;
+      --blue-800: #B5D4F4;
+      --green-50: #173404;
+      --green-600: #97C459;
+      --red-50: #501313;
+      --red-600: #F09595;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+  }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #26215C 0%, #534AB7 55%, #0C447C 100%);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    margin-bottom: 1.5rem;
+    color: #fff;
+  }
+  .hero h1 { font-size: 22px; font-weight: 600; margin-bottom: 6px; }
+  .hero p { font-size: 13px; opacity: .85; line-height: 1.55; margin-bottom: 12px; }
+  .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hbadge {
+    background: rgba(255,255,255,.18);
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 20px;
+    padding: 3px 11px;
+    font-size: 11px;
+    font-weight: 500;
+    color: #fff;
+  }
+
+  /* TABS */
+  .tabs-wrap {
+    background: var(--bg-primary);
+    border-radius: var(--radius-lg);
+    border: 0.5px solid var(--border);
+    padding: 10px 12px;
+    margin-bottom: 1.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tab {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    border: 1px solid var(--border-mid);
+    background: transparent;
+    color: var(--text-secondary);
+    transition: all .15s;
+    white-space: nowrap;
+  }
+  .tab:hover { background: var(--bg-secondary); }
+  .tab.active { background: #534AB7; color: #fff; border-color: #534AB7; }
+
+  /* SECTIONS */
+  .section { display: none; }
+  .section.active { display: block; }
+
+  .section-title {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 1.2rem;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #534AB7;
+    color: var(--text-primary);
+  }
+
+  /* STAT ROW */
+  .stat-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 1.2rem; }
+  .stat-card {
+    flex: 1;
+    min-width: 100px;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    padding: 10px 14px;
+    text-align: center;
+    border: 0.5px solid var(--border);
+  }
+  .stat-num { font-size: 22px; font-weight: 600; color: #534AB7; }
+  .stat-lbl { font-size: 10px; color: var(--text-muted); margin-top: 2px; }
+
+  /* TIMELINE */
+  .timeline { position: relative; padding-left: 22px; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 7px; top: 0; bottom: 0;
+    width: 2px;
+    background: var(--purple-200);
+  }
+  .te { position: relative; margin-bottom: 16px; padding-left: 16px; }
+  .te::before {
+    content: '';
+    position: absolute;
+    left: -16px; top: 7px;
+    width: 12px; height: 12px;
+    border-radius: 50%;
+    background: #534AB7;
+    border: 2px solid var(--bg-primary);
+    box-shadow: 0 0 0 2px #534AB7;
+  }
+  .te.up::before { background: #D85A30; box-shadow: 0 0 0 2px #D85A30; }
+  .te-year { font-size: 12px; font-weight: 600; color: #534AB7; margin-bottom: 3px; }
+  .te.up .te-year { color: #D85A30; }
+  .te-text { font-size: 13px; color: var(--text-primary); line-height: 1.55; }
+  .te-up-tag {
+    display: inline-block;
+    background: var(--coral-50);
+    color: var(--coral-600);
+    border-radius: 10px;
+    padding: 1px 8px;
+    font-size: 10px;
+    font-weight: 600;
+    margin-left: 6px;
+  }
+
+  /* GRID */
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 1.2rem; }
+
+  /* CARDS */
+  .card {
+    background: var(--bg-primary);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1rem 1.25rem;
+  }
+  .card-title { font-size: 13px; font-weight: 600; margin-bottom: 9px; color: var(--text-primary); }
+  .card-title i { font-size: 16px; vertical-align: -2px; margin-right: 6px; }
+  .card ul { padding-left: 16px; font-size: 12.5px; line-height: 1.75; color: var(--text-secondary); }
+  .card li { margin-bottom: 3px; }
+  .card li strong { color: var(--text-primary); font-weight: 600; }
+
+  /* UP SECTION */
+  .up-section {
+    background: var(--coral-50);
+    border: 1px solid #F5C4B3;
+    border-radius: var(--radius-lg);
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.2rem;
+  }
+  .up-title { font-size: 13px; font-weight: 600; color: var(--coral-600); margin-bottom: 9px; }
+  .up-section ul { padding-left: 16px; font-size: 12.5px; line-height: 1.75; color: var(--coral-800); }
+  .up-section li { margin-bottom: 4px; }
+  .up-section li strong { color: var(--coral-800); font-weight: 700; }
+
+  /* TRAP SECTION */
+  .trap-section {
+    background: var(--amber-50);
+    border: 1px solid #FAC775;
+    border-radius: var(--radius-lg);
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.2rem;
+  }
+  .trap-title { font-size: 13px; font-weight: 600; color: var(--amber-600); margin-bottom: 9px; }
+  .trap-section ul { padding-left: 16px; font-size: 12.5px; line-height: 1.75; color: var(--amber-900); }
+  .trap-section li { margin-bottom: 4px; }
+  .trap-section li strong { font-weight: 700; }
+
+  /* TABLE */
+  .table-wrap { overflow-x: auto; margin-bottom: 1.2rem; border-radius: var(--radius-lg); border: 0.5px solid var(--border); }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; min-width: 500px; }
+  th {
+    background: var(--purple-50);
+    color: var(--purple-800);
+    font-weight: 600;
+    padding: 9px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--purple-200);
+    white-space: nowrap;
+  }
+  td {
+    padding: 7px 12px;
+    border-bottom: 0.5px solid var(--border);
+    color: var(--text-primary);
+    vertical-align: top;
+    line-height: 1.5;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: var(--bg-secondary); }
+  .up-cell { color: #993C1D; font-weight: 600; }
+  td strong { font-weight: 600; }
+
+  /* ACT BOX */
+  .act-box {
+    border-left: 3px solid #534AB7;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    background: var(--bg-secondary);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text-primary);
+  }
+  .act-box.coral { border-color: #D85A30; }
+  .act-box.teal { border-color: #1D9E75; }
+  .act-box.amber { border-color: #BA7517; }
+  .act-box strong { font-weight: 600; }
+
+  /* MCQ */
+  .score-bar {
+    background: var(--bg-primary);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 10px 16px;
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .score-bar span { font-size: 13px; color: var(--text-secondary); }
+  .score-val { font-size: 18px; font-weight: 600; color: #534AB7; }
+
+  .mcq-q {
+    background: var(--bg-primary);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 14px;
+    margin-bottom: 12px;
+  }
+  .mcq-num { font-size: 11px; font-weight: 600; color: #534AB7; margin-bottom: 5px; text-transform: uppercase; letter-spacing: .5px; }
+  .mcq-text { font-size: 13.5px; line-height: 1.55; color: var(--text-primary); margin-bottom: 10px; font-weight: 500; }
+  .mcq-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  @media(max-width:520px){ .mcq-opts { grid-template-columns: 1fr; } }
+  .opt {
+    padding: 7px 12px;
+    border-radius: var(--radius-md);
+    font-size: 12.5px;
+    cursor: pointer;
+    border: 0.5px solid var(--border-mid);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    transition: all .12s;
+    text-align: left;
+    line-height: 1.4;
+  }
+  .opt:hover:not(:disabled) { background: var(--purple-50); border-color: var(--purple-200); }
+  .opt.correct { background: var(--green-50); border-color: #97C459; color: var(--green-600); font-weight: 600; }
+  .opt.wrong { background: var(--red-50); border-color: #F09595; color: var(--red-600); }
+  .opt:disabled { cursor: default; opacity: .65; }
+  .opt.correct, .opt.wrong { opacity: 1 !important; }
+  .mcq-exp {
+    display: none;
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: var(--teal-50);
+    border-radius: var(--radius-md);
+    font-size: 12.5px;
+    color: var(--teal-600);
+    line-height: 1.6;
+    border-left: 3px solid #1D9E75;
+  }
+  .mcq-exp.show { display: block; }
+  .mcq-exp strong { font-weight: 700; }
+
+  .final-score {
+    display: none;
+    margin-top: 1.2rem;
+    padding: 1.2rem;
+    background: var(--purple-50);
+    border-radius: var(--radius-lg);
+    font-size: 15px;
+    text-align: center;
+    color: var(--purple-800);
+    font-weight: 600;
+    border: 1px solid var(--purple-200);
+  }
+  .final-score p { font-size: 13px; font-weight: 400; margin-top: 6px; color: var(--text-secondary); }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    padding: 1.5rem 0 2rem;
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  /* PRINT */
+  @media print {
+    .tabs-wrap, .tab { display: none; }
+    .section { display: block !important; page-break-inside: avoid; }
+    body { background: #fff; }
+  }
+
+  @media(max-width:600px) {
+    .hero h1 { font-size: 17px; }
+    .container { padding: 1rem .75rem; }
+    .stat-card { min-width: 80px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- HERO -->
+  <div class="hero">
+    <h1>&#127758; Modern India &amp; Freedom Movement — UPPSC 2026</h1>
+    <p>NCERT-based comprehensive notes &nbsp;|&nbsp; 1757–1947 &nbsp;|&nbsp; UP-specific focus &nbsp;|&nbsp; PYQ 2018–2025 integrated &nbsp;|&nbsp; SDM Rank Preparation</p>
+    <div class="hero-badges">
+      <span class="hbadge">📅 1757–1947</span>
+      <span class="hbadge">🗺️ UP Angle Covered</span>
+      <span class="hbadge">📋 PYQ 2018–2025</span>
+      <span class="hbadge">❓ 20 MCQs</span>
+      <span class="hbadge">⚠️ Examiner Traps</span>
+      <span class="hbadge">🎯 SDM Level</span>
+    </div>
+  </div>
+
+  <!-- TABS -->
+  <div class="tabs-wrap">
+    <button class="tab active" onclick="showTab('timeline',this)">📅 Timeline</button>
+    <button class="tab" onclick="showTab('british',this)">🏰 British Expansion</button>
+    <button class="tab" onclick="showTab('gg',this)">👑 Govs &amp; Viceroys</button>
+    <button class="tab" onclick="showTab('revolt',this)">⚔️ 1857 Revolt</button>
+    <button class="tab" onclick="showTab('social',this)">🕉️ Socio-Religious</button>
+    <button class="tab" onclick="showTab('congress',this)">🏛️ Congress &amp; Politics</button>
+    <button class="tab" onclick="showTab('gandhi',this)">✊ Gandhi &amp; Movements</button>
+    <button class="tab" onclick="showTab('acts',this)">📜 Constitutional Acts</button>
+    <button class="tab" onclick="showTab('independence',this)">🇮🇳 Independence 1947</button>
+    <button class="tab" onclick="showTab('mcq',this)">❓ 20 MCQs</button>
+  </div>
+
+  <!-- ===== TIMELINE ===== -->
+  <div class="section active" id="s-timeline">
+    <div class="section-title">Complete Timeline: Modern India 1757–1947</div>
+    <div class="stat-row">
+      <div class="stat-card"><div class="stat-num">190</div><div class="stat-lbl">Years of British Rule</div></div>
+      <div class="stat-card"><div class="stat-num">15</div><div class="stat-lbl">Major Acts Passed</div></div>
+      <div class="stat-card"><div class="stat-num">6</div><div class="stat-lbl">Mass Movements</div></div>
+      <div class="stat-card"><div class="stat-num">36</div><div class="stat-lbl">INC Sessions Pre-1947</div></div>
+    </div>
+    <div class="timeline">
+      <div class="te up">
+        <div class="te-year">1757 — Battle of Plassey <span class="te-up-tag">🔑 Key</span></div>
+        <div class="te-text">Clive defeats Siraj-ud-Daulah. British political power begins in India. Mir Jafar made Nawab. Date: June 23, 1757.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1764 — Battle of Buxar <span class="te-up-tag">More Important than Plassey</span></div>
+        <div class="te-text">British defeat combined forces of Mir Qasim + Shuja-ud-Daula (Awadh) + Shah Alam II. Treaty of Allahabad 1765. Far more significant — established real British supremacy.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1765 — Diwani Rights</div>
+        <div class="te-text">East India Company gets revenue rights (Diwani) of Bengal, Bihar, Orissa from Mughal Emperor Shah Alam II. Dual Government (Nizamat = Indian; Diwani = Company).</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1772 — Warren Hastings becomes Governor-General of Bengal</div>
+        <div class="te-text">First Governor-General of Bengal. Abolished Dual Government. Rohilla War controversy. Regulating Act 1773.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1784 — Pitt's India Act</div>
+        <div class="te-text">Created Board of Control — dual control by Company + Crown. Important constitutional landmark. Effective political authority to Crown.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1793 — Permanent Settlement</div>
+        <div class="te-text">Lord Cornwallis introduces Permanent Settlement in Bengal. Zamindars become landowners. Fixed revenue demand forever. Only in Bengal/Bihar/Orissa — NOT in UP.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1798–1801 — Subsidiary Alliance (Wellesley)</div>
+        <div class="te-text">Lord Wellesley's policy. Indian rulers accept British troops + give territory for their upkeep + surrender foreign policy. Hyderabad (1798), Mysore (1799), Awadh (1801) sign first.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1801 — Awadh joins Subsidiary Alliance <span class="te-up-tag">UP</span></div>
+        <div class="te-text">Nawab of Awadh signs treaty. British control over UP region strengthens greatly. Awadh finally annexed in 1856 — major cause of 1857 revolt in UP.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1813 — Charter Act 1813</div>
+        <div class="te-text">Company's trade monopoly ends (except tea &amp; China trade). Christian missionaries allowed entry. ₹1 lakh allocated for Indian education annually.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1829 — Sati Abolished</div>
+        <div class="te-text">Lord William Bentinck. Regulation XVII. Ram Mohan Roy played crucial role in campaign. First major social reform by British.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1833 — Charter Act 1833</div>
+        <div class="te-text">Company ceases to be commercial body. Governor of Bengal becomes Governor-General of India. Lord William Bentinck = First Governor-General of India.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1835 — Macaulay's Minute on Education</div>
+        <div class="te-text">English medium education adopted. Bentinck accepts Macaulay's recommendation. "Creating a class Indian in blood and colour but English in tastes." Sanskrit/Arabic colleges defunded.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1822 — Mahalwari Settlement <span class="te-up-tag">UP System</span></div>
+        <div class="te-text">Holt Mackenzie introduces Mahalwari system — village community (mahal) collectively responsible for revenue. Used in UP, Punjab, MP. NOT Permanent Settlement (Bengal only).</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1856 — Annexation of Awadh <span class="te-up-tag">UP Critical</span></div>
+        <div class="te-text">Lord Dalhousie annexes Awadh (now UP) on grounds of "misgovernance." Nawab Wajid Ali Shah exiled to Calcutta. This was NOT Doctrine of Lapse — it was misrule pretext. Major cause of 1857.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1857 — First War of Independence <span class="te-up-tag">UP — VERY CRITICAL</span></div>
+        <div class="te-text">Started Meerut (UP) on May 10. Spread to Lucknow (Begum Hazrat Mahal), Kanpur (Nana Sahib), Jhansi (Rani Laxmibai) — all UP. Mangal Pandey (Ballia, UP) — March 29 at Barrackpore.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1858 — Government of India Act 1858</div>
+        <div class="te-text">Crown takes over from Company. Queen's Proclamation Nov 1, 1858 promises no annexation. First Viceroy: Lord Canning. Secretary of State for India created in London.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1875 — Arya Samaj + Aligarh Movement Founded</div>
+        <div class="te-text">Swami Dayananda Saraswati founds Arya Samaj in Bombay. Same year: Sir Syed Ahmad Khan founds MAO College at Aligarh (UP) — later becomes AMU in 1920.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1885 — Indian National Congress Founded</div>
+        <div class="te-text">A.O. Hume + Dadabhai Naoroji + Dinshaw Wacha. First session Bombay (Gokuldas Tejpal Sanskrit College). W.C. Bonnerjee first president. 72 delegates.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1888 — INC Session Allahabad <span class="te-up-tag">UP</span></div>
+        <div class="te-text">INC session at Allahabad, UP. George Yule presided — first British president of INC. UP central to national politics since INC's early years.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1905 — Partition of Bengal + Swadeshi Movement</div>
+        <div class="te-text">Lord Curzon divides Bengal. Swadeshi, Boycott, National Education movements begin. Led to rise of Extremists in INC. Lal-Bal-Pal emerge as dominant voices.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1906 — Muslim League Founded</div>
+        <div class="te-text">Founded at Dhaka by Nawab Salimullah. Aga Khan was president. Demanded separate electorate for Muslims. Led to 1909 Morley-Minto separate electorates.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1907 — Surat Split</div>
+        <div class="te-text">INC splits at Surat. Moderates under Pherozeshah Mehta vs Extremists under Tilak. Party controlled by Moderates till Lucknow reunion in 1916.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1909 — Morley-Minto Reforms (Indian Councils Act)</div>
+        <div class="te-text">Introduced separate electorate for Muslims — "sowed seeds of Partition." Indians in Viceroy's Executive Council. Enlarged legislative councils. Morley (SOS) + Minto (Viceroy).</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1911 — Delhi Durbar — TWO Important Events</div>
+        <div class="te-text">1) Partition of Bengal revoked by King George V. 2) Capital shifted from Calcutta to Delhi. Both in same year 1911. (Confirmed UPPSC 2025 Q3).</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1916 — Lucknow Pact <span class="te-up-tag">UP Critical</span></div>
+        <div class="te-text">INC (Tilak) + Muslim League (Jinnah) sign pact at Lucknow session, UP. Congress accepts separate electorates; ML supports self-governance demand. Extremists + Moderates also reunite.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1919 — Rowlatt Act + Jallianwala Bagh</div>
+        <div class="te-text">Rowlatt Act (detention without trial) March 1919. "Black Act." Gandhi calls hartals. April 13: Jallianwala Bagh massacre — 379 killed (official). Chettur Sankaran Nair resigned from Viceroy's Council.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1919 — Montagu-Chelmsford Reforms (GOI Act 1919)</div>
+        <div class="te-text">Dyarchy in provinces. Transferred subjects (education, health) to Indian ministers. Reserved subjects (finance, law, order) with Governor. Bicameral central legislature.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1920–22 — Non-Cooperation Movement <span class="te-up-tag">UP Epicenter</span></div>
+        <div class="te-text">Gandhi launches against Rowlatt Act + Jallianwala Bagh + Khilafat issue. UP massive participation. Chauri Chaura (Gorakhpur, UP) Feb 4, 1922 — Gandhi withdraws movement.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1925 — Kakori Train Action <span class="te-up-tag">UP</span></div>
+        <div class="te-text">HRAC (Ram Prasad Bismil, Ashfaqullah Khan — both Shahjahanpur, UP) loot train treasury near Kakori, Lucknow district. Bismil + Ashfaq + Roshan Singh executed Dec 19, 1926.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1929 — Lahore Session — Poorna Swaraj</div>
+        <div class="te-text">Jawaharlal Nehru presides. "Poorna Swaraj" (complete independence) resolution. January 26 declared Independence Day (later becomes Republic Day in 1950).</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1930–31 — Civil Disobedience Movement</div>
+        <div class="te-text">Dandi March March 12–April 6, 1930. Gandhi breaks salt law at Dandi. Gandhi-Irwin Pact 1931. Bhagat Singh, Rajguru, Sukhdev executed March 23, 1931.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1931 — Chandra Shekhar Azad's Martyrdom <span class="te-up-tag">UP</span></div>
+        <div class="te-text">Azad cornered by police at Alfred Park, Allahabad (now Azad Park, Prayagraj, UP). Shot himself with last bullet on Feb 27, 1931. Age 24. "I will never be caught alive."</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1935 — Government of India Act 1935</div>
+        <div class="te-text">Most comprehensive act. Provincial autonomy. All-India Federation proposed but NEVER implemented. Federal Court. RBI. Franchise to 30%. Basis of India's 1950 Constitution.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1937 — Congress Wins UP Provincial Election <span class="te-up-tag">UP</span></div>
+        <div class="te-text">Under GOI Act 1935, Congress wins big in UP elections. Govind Ballabh Pant becomes first Congress Chief Minister of United Provinces (UP). Congress rules 7 provinces.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1942 — Quit India Movement <span class="te-up-tag">UP Epicenter</span></div>
+        <div class="te-text">"Do or Die" — Gandhi, Aug 8, Bombay. All leaders arrested Aug 9. Underground: JP Narayan, Aruna Asaf Ali. Ballia (UP) declared "Azad Ballia" under Chittu Pandey. UP was epicenter.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1946 — Cabinet Mission + Direct Action Day</div>
+        <div class="te-text">Cabinet Mission (Cripps + Lawrence + Alexander) — 3-tier federation proposed. Failed. Aug 16: Direct Action Day by ML — Calcutta killings (5000+ dead). Communal violence spreads.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">Aug 14–15, 1947 — Independence &amp; Partition <span class="te-up-tag">HISTORIC</span></div>
+        <div class="te-text">Pakistan: Aug 14. India: Aug 15. Nehru's "Tryst with Destiny" midnight speech. Mountbatten = Last Viceroy + First Gov-Gen. Radcliffe Award announced Aug 17 (2 days late!). UP's Nehru becomes PM.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BRITISH EXPANSION ===== -->
+  <div class="section" id="s-british">
+    <div class="section-title">British Expansion: Battles, Alliances &amp; Land Revenue</div>
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title">&#9876;&#65039; Battle of Plassey 1757</div>
+        <ul>
+          <li><strong>Date:</strong> June 23, 1757</li>
+          <li><strong>British:</strong> Robert Clive</li>
+          <li><strong>Opponent:</strong> Siraj-ud-Daulah (Bengal)</li>
+          <li><strong>Traitor:</strong> Mir Jafar (Siraj's commander)</li>
+          <li><strong>Result:</strong> British win; Mir Jafar made Nawab</li>
+          <li><strong>Significance:</strong> Political foothold, NOT military supremacy yet</li>
+          <li><strong>Pretext:</strong> Black Hole of Calcutta incident (1756)</li>
+          <li><strong>Key:</strong> Won by treachery, not military might</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">&#9876;&#65039; Battle of Buxar 1764 — More Important!</div>
+        <ul>
+          <li><strong>Date:</strong> October 22, 1764</li>
+          <li><strong>Combined force:</strong> Mir Qasim + Shuja-ud-Daula (Awadh) + Shah Alam II</li>
+          <li><strong>British General:</strong> Hector Munro</li>
+          <li><strong>Result:</strong> British win decisively</li>
+          <li><strong>Treaty of Allahabad 1765:</strong> Diwani rights of Bengal, Bihar, Orissa</li>
+          <li><strong>Why more important:</strong> Established real British military supremacy — defeated even Mughal emperor</li>
+          <li><strong>UP link:</strong> Shuja-ud-Daula was Nawab of Awadh (UP)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="up-section">
+      <div class="up-title">🗺️ UP ANGLE — Battle of Buxar &amp; Awadh</div>
+      <ul>
+        <li>Buxar is in present-day Bihar, but <strong>Shuja-ud-Daula</strong> was the Nawab of Awadh (present-day UP) — making it directly connected to UP</li>
+        <li>After Buxar, Awadh became dependent on British — <strong>Subsidiary Alliance signed 1801</strong></li>
+        <li>Awadh's annexation in <strong>1856 (Lord Dalhousie)</strong> was the immediate trigger for 1857 revolt in UP</li>
+        <li>Last Nawab of Awadh <strong>Wajid Ali Shah</strong> exiled to Calcutta — created deep resentment in Lucknow</li>
+        <li><strong>Mahalwari System in UP:</strong> UP had Mahalwari settlement (Holt Mackenzie, 1822) — NOT Permanent Settlement (Bengal only)</li>
+      </ul>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <tr><th>Policy</th><th>Architect</th><th>Year</th><th>Key Feature</th><th>UP Connection</th></tr>
+        <tr><td><strong>Subsidiary Alliance</strong></td><td>Lord Wellesley</td><td>1798 onwards</td><td>Indian rulers pay for British troops, surrender foreign policy</td><td class="up-cell">Awadh signs 1801</td></tr>
+        <tr><td><strong>Doctrine of Lapse</strong></td><td>Lord Dalhousie</td><td>1848–1856</td><td>Adopted sons cannot inherit; state lapses to British</td><td class="up-cell">Jhansi (Rani Laxmibai's cause)</td></tr>
+        <tr><td><strong>Permanent Settlement</strong></td><td>Lord Cornwallis</td><td>1793</td><td>Fixed revenue; Zamindars as proprietors</td><td>Bengal/Bihar/Orissa only — NOT UP</td></tr>
+        <tr><td><strong>Ryotwari Settlement</strong></td><td>Thomas Munro</td><td>1820s</td><td>Direct settlement with peasants</td><td>South India + Bombay — NOT UP</td></tr>
+        <tr><td><strong>Mahalwari Settlement</strong></td><td>Holt Mackenzie</td><td>1822</td><td>Village community (mahal) responsible for revenue</td><td class="up-cell">Used in UP, Punjab, MP</td></tr>
+      </table>
+    </div>
+
+    <div class="trap-section">
+      <div class="trap-title">⚠️ Examiner Traps — British Expansion</div>
+      <ul>
+        <li><strong>Trap 1:</strong> "Plassey is more important than Buxar" — WRONG. Buxar established real British supremacy. Plassey only gave political foothold through treachery.</li>
+        <li><strong>Trap 2:</strong> Subsidiary Alliance was started by <strong>Wellesley</strong>, NOT Cornwallis. Cornwallis = Permanent Settlement.</li>
+        <li><strong>Trap 3:</strong> Doctrine of Lapse was Dalhousie's policy. Jhansi, Nagpur, Satara, Sambalpur, Udaipur annexed. But <strong>Awadh was NOT Doctrine of Lapse</strong> — it was "misgovernance" pretext.</li>
+        <li><strong>Trap 4:</strong> <strong>Mahalwari system in UP</strong> — NOT Permanent Settlement (Bengal only). This distinction comes regularly in UPPSC.</li>
+        <li><strong>Trap 5:</strong> First Governor-General of <em>all India</em> = Lord William Bentinck (1833). Warren Hastings was first Governor-General of Bengal only.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== GOVERNORS & VICEROYS ===== -->
+  <div class="section" id="s-gg">
+    <div class="section-title">Governor-Generals &amp; Viceroys — Key Decisions (Clive to Mountbatten)</div>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Name</th><th>Period</th><th>Key Acts/Events</th><th>Remember For</th></tr>
+        <tr><td><strong>Robert Clive</strong></td><td>1757–60, 1765–67</td><td>Battle of Plassey; Diwani of Bengal 1765; Dual Government</td><td>Plassey; Diwani rights; "Clive of India"</td></tr>
+        <tr><td><strong>Warren Hastings</strong></td><td>1772–85</td><td>First Gov-Gen Bengal; Rohilla War; 1st Anglo-Maratha War; Regulating Act 1773; Pitt's India Act 1784</td><td>First Governor-General Bengal; Impeached by Burke/Fox</td></tr>
+        <tr><td><strong>Lord Cornwallis</strong></td><td>1786–93</td><td>Permanent Settlement 1793; Cornwallis Code; 3rd Anglo-Mysore War</td><td>Permanent Settlement; "Father of Civil Services in India"</td></tr>
+        <tr><td><strong>Lord Wellesley</strong></td><td>1798–1805</td><td>Subsidiary Alliance; 4th Anglo-Mysore War (Tipu dies 1799); 2nd Anglo-Maratha War</td><td>Subsidiary Alliance; "The most imperialist Gov-Gen"</td></tr>
+        <tr><td><strong>Lord Hastings</strong></td><td>1813–23</td><td>3rd Anglo-Maratha War (ended Maratha power 1818); Anglo-Nepal War 1814; Treaty of Sagauli 1816</td><td>Ended Maratha power; Treaty of Sagauli — Shimla/Nainital to British</td></tr>
+        <tr><td><strong>Lord William Bentinck</strong></td><td>1828–35</td><td>Sati abolished 1829; Thuggee suppressed; English education 1835; Charter Act 1833 — First Gov-Gen of India</td><td>Sati abolition; First Gov-Gen of ALL India; "Most liberal GG"</td></tr>
+        <tr><td><strong>Lord Dalhousie</strong></td><td>1848–56</td><td>Doctrine of Lapse; Railways (1853 Bombay-Thane); Telegraph; Post offices; PWD; Annexation of Awadh 1856</td><td>Railways + Telegraph; Doctrine of Lapse; Awadh annexation = 1857</td></tr>
+        <tr><td><strong>Lord Canning</strong></td><td>1856–62</td><td>1857 Revolt; GOI Act 1858; Crown Rule begins; First Viceroy; Universities Act 1857</td><td>First Viceroy; "Clemency Canning"; last Gov-Gen + first Viceroy</td></tr>
+        <tr><td><strong>Lord Mayo</strong></td><td>1869–72</td><td>Financial decentralization; First census 1872; Assassinated in Andamans</td><td>Only Viceroy assassinated; First census India</td></tr>
+        <tr><td><strong>Lord Ripon</strong></td><td>1880–84</td><td>Local Self-Government 1882; Ilbert Bill controversy; First Factory Act 1881; Repeal of Vernacular Press Act</td><td>"Most popular Viceroy"; Local Self-Govt; Ilbert Bill</td></tr>
+        <tr><td><strong>Lord Curzon</strong></td><td>1899–1905</td><td>Partition of Bengal 1905; Ancient Monuments Act 1904; Calcutta Corporation Act; University Act 1904</td><td>Partition of Bengal; "Most hated Viceroy"; "Imperialist"</td></tr>
+        <tr><td><strong>Lord Minto II</strong></td><td>1905–10</td><td>Morley-Minto Reforms 1909; Surat Split 1907</td><td>Morley-Minto Act; Separate electorates for Muslims</td></tr>
+        <tr><td><strong>Lord Hardinge II</strong></td><td>1910–16</td><td>Partition of Bengal revoked 1911; Capital Delhi 1911; Bomb attack on Delhi Durbar (survived)</td><td>Delhi Durbar 1911; Capital shift Calcutta→Delhi</td></tr>
+        <tr><td><strong>Lord Chelmsford</strong></td><td>1916–21</td><td>Montagu-Chelmsford Reforms (GOI Act 1919); Rowlatt Act 1919; Jallianwala Bagh 1919</td><td>Dyarchy; Rowlatt Act; JBM on his watch</td></tr>
+        <tr><td><strong>Lord Reading</strong></td><td>1921–26</td><td>Non-Cooperation Movement; Chauri Chaura 1922; Gandhi arrested 1922; Moplah Rebellion 1921</td><td>NCM era; Gandhi's first arrest in India</td></tr>
+        <tr><td><strong>Lord Irwin</strong></td><td>1926–31</td><td>Simon Commission 1927; Civil Disobedience 1930; Gandhi-Irwin Pact March 1931; Lahore Session 1929</td><td>Gandhi-Irwin Pact; CDM; Poorna Swaraj on his watch</td></tr>
+        <tr><td><strong>Lord Linlithgow</strong></td><td>1936–44</td><td>GOI Act 1935 implemented; WWII; August Offer 1940; Cripps Mission 1942; Quit India Movement</td><td>Longest serving Viceroy; Quit India suppression</td></tr>
+        <tr><td><strong>Lord Wavell</strong></td><td>1944–47</td><td>Simla Conference 1945; Cabinet Mission 1946; Wavell Plan</td><td>Simla Conference; Wavell Plan; Cabinet Mission</td></tr>
+        <tr><td><strong>Lord Mountbatten</strong></td><td>Feb–Aug 1947</td><td>Last Viceroy; Mountbatten Plan June 3, 1947; Partition; Independence; First Gov-Gen of free India</td><td>Last Viceroy; Partition Plan; Radcliffe Line (Aug 17)</td></tr>
+      </table>
+    </div>
+    <div class="up-section">
+      <div class="up-title">🗺️ UP ANGLE — Governors &amp; Viceroys</div>
+      <ul>
+        <li><strong>Dalhousie:</strong> Annexed Awadh (Lucknow) 1856 — directly caused 1857 revolt in UP; Dalhousie is most important GG for UP history</li>
+        <li><strong>Canning:</strong> Suppressed 1857 revolt; "Clemency Canning" — offered amnesty in Awadh/Lucknow which was controversial</li>
+        <li><strong>Ripon:</strong> Ilbert Bill (1883) allowed Indian judges to try European criminals — huge significance for UP intellectuals</li>
+        <li><strong>Curzon:</strong> Partition of Bengal triggered Swadeshi which energized UP leaders like Tilak; Curzon's arrogance galvanized national movement</li>
+        <li><strong>Chelmsford:</strong> Jallianwala Bagh happened on his watch; GOI Act 1919 created UP Provincial Legislative Council</li>
+        <li><strong>Irwin:</strong> Gandhi-Irwin Pact — CDM affected UP farmers greatly (no-revenue campaign in Allahabad, Agra districts)</li>
+        <li><strong>Linlithgow:</strong> Congress UP government resigned 1939; Quit India 1942 — UP was hardest hit province for repression</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== 1857 REVOLT ===== -->
+  <div class="section" id="s-revolt">
+    <div class="section-title">1857 Revolt — First War of Independence</div>
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title">🔥 Immediate Cause — Greased Cartridges</div>
+        <ul>
+          <li><strong>Enfield rifle cartridges:</strong> Minie bullets — rumored to be greased with pig + cow fat</li>
+          <li><strong>Mangal Pandey:</strong> Fired at British officer at Barrackpore (Bengal), March 29, 1857 — executed April 8, 1857</li>
+          <li><strong>Meerut incident:</strong> 85 sepoys court-martialed for refusing cartridges, May 9</li>
+          <li><strong>May 10, 1857:</strong> Sepoys in Meerut mutiny, march to Delhi</li>
+          <li><strong>Bahadur Shah Zafar:</strong> Last Mughal emperor declared leader of revolt</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">⚡ Underlying Causes</div>
+        <ul>
+          <li><strong>Political:</strong> Doctrine of Lapse; Annexation of Awadh 1856 (UP)</li>
+          <li><strong>Economic:</strong> Ruin of Indian handicrafts; drain of wealth; heavy taxation</li>
+          <li><strong>Military:</strong> Racial discrimination; General Service Enlistment Act 1856 (cross seas)</li>
+          <li><strong>Social-Religious:</strong> Fear of forced conversion; Widow Remarriage Act 1856; Western education</li>
+          <li><strong>Intellectual:</strong> Macaulay's education seen as cultural attack on Indian traditions</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="up-section">
+      <div class="up-title">🗺️ UP ANGLE — 1857 Revolt (MOST IMPORTANT FOR UPPSC)</div>
+      <ul>
+        <li><strong>Meerut (UP) — Starting Point:</strong> May 10, 1857 — Sepoys revolt, shoot British officers, free their imprisoned colleagues, march to Delhi. This is the OFFICIAL start date of the 1857 revolt.</li>
+        <li><strong>Lucknow (UP):</strong> Begum Hazrat Mahal leads revolt as "Regent of Awadh." Declares son Birjis Qadr as Nawab. Siege of Lucknow Residency (famous). British Resident Henry Lawrence killed. Henry Havelock &amp; Colin Campbell recaptured Lucknow.</li>
+        <li><strong>Kanpur/Cawnpore (UP):</strong> Nana Sahib (adopted son of Peshwa Baji Rao II) leads. Massacre at Satichaura Ghat and Bibighar. British under Havelock eventually recaptured.</li>
+        <li><strong>Jhansi (UP):</strong> Rani Laxmibai refuses to submit. Jhansi besieged by Sir Hugh Rose. Rani escapes to Kalpi, then Gwalior. Dies fighting June 18, 1858 near Gwalior ("She was the best and bravest" — Hugh Rose).</li>
+        <li><strong>Bareilly (UP):</strong> Khan Bahadur Khan declares himself Nawab Nazim of Rohilkhand. Hanged after capture.</li>
+        <li><strong>Fatehpur (UP):</strong> Liaquat Ali leads revolt in Fatehpur district.</li>
+        <li><strong>Mangal Pandey:</strong> Born in Nagwa village, Ballia district (UP) — "Grandfather of Indian Revolution." The spark at Barrackpore (Bengal).</li>
+        <li><strong>Shah Mal (Baghpat, UP):</strong> Led peasant revolt in Baghpat — less known but important for UP Prelims.</li>
+      </ul>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <tr><th>Center of Revolt</th><th>Indian Leader</th><th>British Suppressor</th><th>Outcome</th></tr>
+        <tr><td>Delhi</td><td>Bahadur Shah Zafar</td><td>John Nicholson (died), John Hudson</td><td>Shah Zafar captured; exiled to Rangoon; died 1862</td></tr>
+        <tr><td class="up-cell">Lucknow (UP)</td><td class="up-cell">Begum Hazrat Mahal</td><td>Havelock, Outram, Colin Campbell</td><td class="up-cell">Suppressed; Begum escapes to Nepal; dies 1879</td></tr>
+        <tr><td class="up-cell">Kanpur/Cawnpore (UP)</td><td class="up-cell">Nana Sahib</td><td>Henry Havelock</td><td class="up-cell">Nana Sahib flees; fate UNKNOWN (never captured)</td></tr>
+        <tr><td class="up-cell">Jhansi (UP)</td><td class="up-cell">Rani Laxmibai</td><td>Sir Hugh Rose</td><td class="up-cell">Rani dies June 18, 1858 near Gwalior in battle</td></tr>
+        <tr><td>Bihar (Jagdishpur)</td><td>Kunwar Singh (80 yr old)</td><td>William Taylor</td><td>Died April 26, 1858 of battle wounds</td></tr>
+        <tr><td class="up-cell">Bareilly (UP)</td><td class="up-cell">Khan Bahadur Khan</td><td>Colin Campbell</td><td class="up-cell">Hanged after capture 1860</td></tr>
+        <tr><td>Rajasthan</td><td>Tantia Tope (helped Rani)</td><td>Napier, Smith</td><td>Hanged April 18, 1859 — last to be caught</td></tr>
+      </table>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title">✗ Why the Revolt Failed</div>
+        <ul>
+          <li>No unified leadership — different motives in different regions</li>
+          <li>No all-India character — South, Punjab, Bengal largely uninvolved</li>
+          <li>Sikh and Gurkha rulers supported British</li>
+          <li>No economic program — just restoration of old feudal order</li>
+          <li>British had superior arms, communication (telegraph helped enormously)</li>
+          <li>Railway network helped British move troops quickly</li>
+          <li>Educated Indians (Brahmo Samaj, etc.) did not support revolt</li>
+          <li>Started too early — planning incomplete</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">✓ Results &amp; Aftermath</div>
+        <ul>
+          <li>East India Company dissolved — Crown takes direct control</li>
+          <li>Government of India Act 1858</li>
+          <li>First Viceroy = Lord Canning (also last GG)</li>
+          <li>Secretary of State for India created (London)</li>
+          <li>Queen's Proclamation Nov 1, 1858 — no more annexations; equality regardless of race</li>
+          <li>Army reorganized — more British soldiers; artillery only to British</li>
+          <li>Indian princes assured — no Doctrine of Lapse</li>
+          <li>"Divide and Rule" policy intensified — communal differences exploited</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="trap-section">
+      <div class="trap-title">⚠️ Examiner Traps — 1857 Revolt</div>
+      <ul>
+        <li><strong>Trap 1:</strong> Mangal Pandey incident was at <strong>Barrackpore</strong> (Bengal), NOT Meerut. The Meerut sepoys started on May 10 — these are different events 41 days apart.</li>
+        <li><strong>Trap 2:</strong> Rani Laxmibai died <strong>near Gwalior</strong> (in battle), NOT in Jhansi. Jhansi fell but she escaped to Kalpi then Gwalior before dying fighting.</li>
+        <li><strong>Trap 3:</strong> Nana Sahib's fate is <strong>UNKNOWN</strong> — he was never captured or confirmed dead. Do NOT say he was executed.</li>
+        <li><strong>Trap 4:</strong> "First War of Independence" term was coined by <strong>V.D. Savarkar (1909)</strong>, NOT any British historian. British called it "Sepoy Mutiny." S.N. Sen (official historian) called it "Mutiny that became a Rebellion."</li>
+        <li><strong>Trap 5:</strong> Bahadur Shah Zafar was exiled to <strong>Rangoon</strong> (Myanmar), NOT executed. He died there in 1862. His sons were shot by John Hudson.</li>
+        <li><strong>Trap 6:</strong> The revolt started in <strong>Meerut</strong> (UP) on May 10, not Delhi. Delhi was reached by the rebels later on the same day.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== SOCIO-RELIGIOUS ===== -->
+  <div class="section" id="s-social">
+    <div class="section-title">Socio-Religious Reform Movements</div>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Organization</th><th>Founder</th><th>Year</th><th>Place</th><th>Key Focus</th></tr>
+        <tr><td><strong>Brahmo Samaj</strong></td><td>Raja Ram Mohan Roy</td><td>1828</td><td>Calcutta</td><td>Monotheism, no idol worship, women's rights, education; fought Sati</td></tr>
+        <tr><td>Tattvabodhini Sabha</td><td>Debendranath Tagore</td><td>1839</td><td>Calcutta</td><td>Reformed Brahmo Samaj; Rabindranath Tagore's father</td></tr>
+        <tr><td>Prarthana Samaj</td><td>Atmaram Pandurang</td><td>1867</td><td>Bombay</td><td>Social reform; MG Ranade + RG Bhandarkar platform</td></tr>
+        <tr><td><strong>Arya Samaj</strong></td><td>Swami Dayananda Saraswati</td><td>1875</td><td>Bombay</td><td>"Back to Vedas"; no idols; women's education; opposed caste; Shuddhi movement</td></tr>
+        <tr><td>Ramakrishna Mission</td><td>Swami Vivekananda</td><td>1897</td><td>Belur (Bengal)</td><td>Vedanta; social service; "Practical Vedanta"; Chicago Parliament 1893</td></tr>
+        <tr><td>Theosophical Society</td><td>Madame Blavatsky + Olcott</td><td>1875</td><td>New York (India HQ: Adyar)</td><td>Revival of Hindu/Buddhist traditions; Annie Besant later led it</td></tr>
+        <tr><td><strong>Aligarh Movement</strong></td><td>Sir Syed Ahmad Khan</td><td>1875</td><td class="up-cell">Aligarh (UP)</td><td>Modern education for Muslims; MAO College 1875; Scientific outlook</td></tr>
+        <tr><td>Satyashodhak Samaj</td><td>Jyotiba Phule</td><td>1873</td><td>Pune</td><td>Anti-caste; lower caste education; women's uplift; opposed Brahmin dominance</td></tr>
+        <tr><td>Radhaswami Satsang</td><td>Shiv Dayal Singh (Swami Ji)</td><td>1861</td><td class="up-cell">Agra (UP)</td><td>Monotheistic; nirguna bhakti; strong following in UP</td></tr>
+        <tr><td>Deva Samaj</td><td>Shiv Narayan Agnihotri</td><td>1887</td><td>Lahore</td><td>Scientific approach to religion; ethics-based faith; ex-Brahmo member</td></tr>
+        <tr><td>Ahmadiyya Movement</td><td>Mirza Ghulam Ahmad</td><td>1889</td><td>Qadian (Punjab)</td><td>Reform within Islam; considered heretical by orthodox Muslims</td></tr>
+        <tr><td>Bharat Dharma Mahamandal</td><td>Pandit Din Dayalu Sharma</td><td>1887</td><td class="up-cell">Banaras (UP)</td><td>Orthodox Hindu; opposed Arya Samaj reforms; defend tradition</td></tr>
+      </table>
+    </div>
+    <div class="up-section">
+      <div class="up-title">🗺️ UP ANGLE — Socio-Religious Reforms</div>
+      <ul>
+        <li><strong>Aligarh Movement (Aligarh, UP):</strong> Sir Syed Ahmad Khan founds MAO College 1875 — becomes <strong>Aligarh Muslim University (AMU) in 1920</strong>. Critical for Muslim modernization. Aligarh is in UP.</li>
+        <li><strong>Radhaswami Satsang (Agra, UP):</strong> Founded 1861 by Shiv Dayal Singh — monotheistic movement, very strong in UP. HQ still at Dayalbagh, Agra.</li>
+        <li><strong>Bharat Dharma Mahamandal (Banaras/Varanasi, UP):</strong> Orthodox Hindu organization to counter reform movements. Founded at Varanasi.</li>
+        <li><strong>Arya Samaj in UP:</strong> Very strong presence. DAV schools across UP. Dayananda's "Satyarth Prakash" widely read. Shuddhi (reconversion) ceremonies held in UP.</li>
+        <li><strong>Madan Mohan Malaviya (Allahabad, UP):</strong> Founded Banaras Hindu University (BHU) 1916 at Varanasi, UP. INC President 1909, 1918. Led Hindi movement strongly.</li>
+        <li><strong>Sanatan Dharma Movement:</strong> Strong in UP; opposed Arya Samaj's radical Vedic reforms. Pandit Madan Mohan Malaviya was associated.</li>
+      </ul>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title">⭐ Raja Ram Mohan Roy — Key Facts</div>
+        <ul>
+          <li>Born 1772, Bengal; died 1833, Bristol (England)</li>
+          <li>"Father of Indian Renaissance" / "Father of Modern India"</li>
+          <li>Opposed Sati — sister-in-law was a victim (personal motivation)</li>
+          <li>Founded Brahmo Samaj 1828</li>
+          <li>First Indian to use term "Hinduism"</li>
+          <li>Advocated English education (supported Macaulay's 1835 policy)</li>
+          <li>Edited: Sambad Kaumudi (Bengali), Mirat-ul-Akhbar (Persian)</li>
+          <li>Title "Raja" given by Mughal Emperor Akbar II</li>
+          <li>Went to England to plead for Mughal emperor's pension</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">⭐ Swami Dayananda — Key Facts</div>
+        <ul>
+          <li>Born 1824, Tankara, Gujarat; died 1883, Ajmer (Rajasthan)</li>
+          <li>Founded Arya Samaj 1875 in Bombay</li>
+          <li>"Go back to Vedas" — Vedic authority only; reject later texts</li>
+          <li>Opposed idol worship, caste by birth, child marriage, Sati</li>
+          <li>Supported women's education and widow remarriage</li>
+          <li>Shuddhi movement — reconversion of non-Hindus back to Hinduism</li>
+          <li>Wrote: <em>Satyarth Prakash</em> (Light of Truth) — most important text</li>
+          <li>Advocated Hindi as national language</li>
+          <li>Poisoned by a courtesan at Jodhpur Maharaja's palace</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CONGRESS AND POLITICS ===== -->
+  <div class="section" id="s-congress">
+    <div class="section-title">Indian National Congress — Formation, Sessions &amp; Leaders</div>
+    <div class="act-box">
+      <strong>INC Founded:</strong> December 28, 1885 | Bombay (Gokuldas Tejpal Sanskrit College) | President: W.C. Bonnerjee | A.O. Hume (a retired ICS officer), Dadabhai Naoroji, Dinshaw Wacha were key founders | 72 delegates attended first session
+    </div>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Year</th><th>Session City</th><th>President</th><th>Key Decision/Significance</th><th>UP Connection</th></tr>
+        <tr><td>1885</td><td>Bombay</td><td>W.C. Bonnerjee</td><td>Founding session; 72 delegates</td><td>—</td></tr>
+        <tr><td>1886</td><td>Calcutta</td><td>Dadabhai Naoroji</td><td>First Indian to chair INC</td><td>—</td></tr>
+        <tr><td class="up-cell">1888</td><td class="up-cell">Allahabad (UP)</td><td class="up-cell">George Yule</td><td class="up-cell">First British president; UP hosts INC</td><td class="up-cell">Allahabad, UP</td></tr>
+        <tr><td class="up-cell">1892</td><td class="up-cell">Allahabad (UP)</td><td class="up-cell">W.C. Bonnerjee</td><td>—</td><td class="up-cell">Allahabad, UP</td></tr>
+        <tr><td class="up-cell">1899</td><td class="up-cell">Lucknow (UP)</td><td class="up-cell">Romesh Chunder Dutt</td><td class="up-cell">Economic drain discussion; first Lucknow session</td><td class="up-cell">Lucknow, UP</td></tr>
+        <tr><td>1907</td><td>Surat</td><td>Rash Behari Ghosh</td><td>Surat Split — Moderates vs Extremists; Tilak expelled</td><td>—</td></tr>
+        <tr><td>1909</td><td>Lahore</td><td>Madan Mohan Malaviya</td><td>Malaviya presides — UP's own</td><td class="up-cell">Malaviya from Allahabad, UP</td></tr>
+        <tr><td class="up-cell">1916</td><td class="up-cell">Lucknow (UP)</td><td class="up-cell">Ambika Charan Majumdar</td><td class="up-cell">Lucknow Pact; INC + ML unite; Extremists + Moderates reunite</td><td class="up-cell">Lucknow, UP — MOST IMPORTANT</td></tr>
+        <tr><td>1920</td><td>Nagpur</td><td>C. Vijayaraghavachariar</td><td>Non-Cooperation Movement adopted; Gandhi takes control of INC</td><td>—</td></tr>
+        <tr><td>1924</td><td>Belgaum</td><td><strong>Gandhi</strong></td><td>ONLY time Gandhi presided over INC</td><td>—</td></tr>
+        <tr><td>1929</td><td>Lahore</td><td>Jawaharlal Nehru</td><td>Poorna Swaraj resolution; Jan 26 declared Independence Day</td><td class="up-cell">Nehru from Allahabad, UP</td></tr>
+        <tr><td>1931</td><td>Karachi</td><td>Vallabhbhai Patel</td><td>Fundamental Rights resolution; Gandhi-Irwin Pact ratified; Bhagat Singh's execution condemned</td><td>—</td></tr>
+        <tr><td class="up-cell">1936</td><td class="up-cell">Lucknow (UP)</td><td class="up-cell">Jawaharlal Nehru</td><td class="up-cell">Socialism adopted; provincial elections decided; Nehru re-elected president</td><td class="up-cell">Lucknow, UP</td></tr>
+        <tr><td>1937</td><td>Faizpur (Maharashtra)</td><td>Jawaharlal Nehru</td><td>First rural session of INC; agrarian program</td><td>—</td></tr>
+        <tr><td>1938</td><td>Haripura</td><td>Subhas Chandra Bose</td><td>Bose elected; planning committee set up</td><td>—</td></tr>
+        <tr><td>1939</td><td>Tripuri</td><td>Subhas Chandra Bose</td><td>Bose re-elected defeating Gandhi's candidate; Bose later resigns; forms Forward Bloc</td><td>—</td></tr>
+      </table>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title">⚖️ Moderates (1885–1905)</div>
+        <ul>
+          <li><strong>Leaders:</strong> Dadabhai Naoroji, Gopal Krishna Gokhale, Pherozeshah Mehta, R.C. Dutt, Surendranath Banerjee</li>
+          <li><strong>Methods:</strong> Petitions, memorials, prayers, delegations to British</li>
+          <li><strong>Belief:</strong> British sense of justice will prevail; constitutional methods</li>
+          <li><strong>Demands:</strong> More Indians in civil services; reduce military spending; end economic drain</li>
+          <li><strong>Drain Theory:</strong> Dadabhai Naoroji — "Poverty and Un-British Rule in India" 1901</li>
+          <li><strong>Nicknamed:</strong> "Mendicants" (beggars) by Bal Gangadhar Tilak</li>
+          <li><strong>Gokhale's praise:</strong> Gandhi called him "my political guru"</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">🔥 Extremists — Lal-Bal-Pal</div>
+        <ul>
+          <li><strong>Lal:</strong> Lala Lajpat Rai (Punjab) — "Lion of Punjab"</li>
+          <li><strong>Bal:</strong> Bal Gangadhar Tilak (Maharashtra) — "Lokmanya"</li>
+          <li><strong>Pal:</strong> Bipin Chandra Pal (Bengal) — "Father of Revolutionary Thought"</li>
+          <li><strong>Methods:</strong> Swadeshi, Boycott, National education, Self-governance (Swaraj)</li>
+          <li><strong>Belief:</strong> Swaraj is birthright; no faith in British justice; mass agitation needed</li>
+          <li><strong>Tilak's slogan:</strong> "Swaraj is my birthright and I shall have it"</li>
+          <li><strong>Tilak's Ganesh Utsav:</strong> Used for nationalist mobilization in Maharashtra</li>
+          <li><strong>Split at:</strong> Surat 1907; <strong>reunited:</strong> Lucknow (UP) 1916</li>
+        </ul>
+      </div>
+    </div>
+    <div class="up-section">
+      <div class="up-title">🗺️ UP ANGLE — Congress &amp; Key UP Leaders</div>
+      <ul>
+        <li><strong>4 INC sessions in Lucknow</strong> (1899, 1916, 1936) + 2 in Allahabad (1888, 1892) = 6 sessions in UP — more than most states</li>
+        <li><strong>Lucknow Pact 1916:</strong> Tilak + Jinnah engineer Hindu-Muslim unity at Lucknow. Congress accepts separate electorates. Momentous for national movement.</li>
+        <li><strong>Motilal Nehru (Allahabad, UP):</strong> INC President twice (1919, 1928). Drafted Nehru Report 1928. Father of Jawaharlal Nehru.</li>
+        <li><strong>Jawaharlal Nehru (Allahabad, UP):</strong> Born Nov 14, 1889. INC President: 1929 (Poorna Swaraj), 1936, 1937, 1946. India's first PM.</li>
+        <li><strong>Madan Mohan Malaviya (Allahabad, UP):</strong> Founded BHU 1916. INC President 1909, 1918. "Mahamana." Led Hindi movement. Founded <em>Abhyudaya</em> and <em>Leader</em> newspapers from Allahabad.</li>
+        <li><strong>Govind Ballabh Pant (Almora, later UP):</strong> First Chief Minister of UP (United Provinces) under Congress 1937. Later Home Minister of India.</li>
+        <li><strong>Purushottam Das Tandon (Allahabad, UP):</strong> "Rajarshi Tandon" — INC President 1950. Fought strongly for Hindi as national language.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== GANDHI ===== -->
+  <div class="section" id="s-gandhi">
+    <div class="section-title">Gandhi &amp; Mass Movements</div>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Movement</th><th>Year</th><th>Cause/Context</th><th>Key Events</th><th>End/Withdrawal</th></tr>
+        <tr><td><strong>Champaran Satyagraha</strong></td><td>1917</td><td>Indigo planters forcing tinkathia system on peasants</td><td>Gandhi's FIRST movement in India; Rajendra Prasad joins; British inquiry set up</td><td>Tinkathia system abolished; success</td></tr>
+        <tr><td><strong>Kheda Satyagraha</strong></td><td>1918</td><td>Crop failure + British forced revenue collection in Gujarat</td><td>Sardar Vallabhbhai Patel joins Gandhi here; no-revenue campaign</td><td>Revenue collection suspended temporarily</td></tr>
+        <tr><td><strong>Rowlatt Satyagraha</strong></td><td>1919</td><td>Rowlatt Act — detention without trial ("Black Act")</td><td>April 6 nationwide hartal; Jallianwala Bagh April 13; Punjab repression</td><td>Gandhi withdrew after violence in Punjab; became basis for NCM</td></tr>
+        <tr><td><strong>Non-Cooperation Movement</strong></td><td>1920–22</td><td>Jallianwala Bagh + Khilafat issue (Caliph of Turkey); August session 1920</td><td>Boycott of councils, courts, schools; surrender of titles; swadeshi; Khilafat merged; UP massive participation</td><td class="up-cell">Chauri Chaura (Gorakhpur, UP) Feb 4, 1922 — Gandhi withdraws</td></tr>
+        <tr><td><strong>Civil Disobedience Movement</strong></td><td>1930–32</td><td>Salt law; Demand for Poorna Swaraj after Lahore 1929</td><td>Dandi March March 12–April 6; Gandhi breaks salt law; massive arrests; Round Table Conferences</td><td>Gandhi-Irwin Pact March 1931; Second CDM 1932 withdrawn</td></tr>
+        <tr><td><strong>Individual Satyagraha</strong></td><td>1940–41</td><td>Congress opposed to India being dragged into WWII without consent</td><td>Vinoba Bhave = first satyagrahi; Nehru = second</td><td>Replaced by Quit India Movement 1942</td></tr>
+        <tr><td><strong>Quit India Movement</strong></td><td>1942</td><td>WWII stalemate + Cripps Mission failure + popular anger</td><td>"Do or Die" Aug 8 Gowalia Tank Bombay; all leaders arrested Aug 9; underground: JP Narayan, Aruna Asaf Ali; parallel govts</td><td class="up-cell">Ballia (UP) Chittu Pandey's "Azad Ballia"; suppressed by 1944</td></tr>
+      </table>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title">🚶 Dandi March — Complete Details</div>
+        <ul>
+          <li><strong>Start:</strong> March 12, 1930 from Sabarmati Ashram, Ahmedabad</li>
+          <li><strong>End:</strong> April 6, 1930 at Dandi (Navsari district, Gujarat coast)</li>
+          <li><strong>Distance:</strong> ~241 miles (about 385 km)</li>
+          <li><strong>Duration:</strong> 24 days exactly</li>
+          <li><strong>Companions:</strong> 78 followers initially; thousands joined along route</li>
+          <li><strong>Breaking salt law:</strong> Gandhi picked up salt on April 6, 1930</li>
+          <li><strong>C. Rajagopalachari's parallel:</strong> Vedaranyam March (Tamil Nadu)</li>
+          <li><strong>Gandhi arrested:</strong> May 5, 1930 (midnight)</li>
+          <li>Started the Civil Disobedience Movement formally</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">🔥 Quit India Movement — Key Facts</div>
+        <ul>
+          <li><strong>Date:</strong> August 8, 1942 — "Do or Die" speech at Gowalia Tank Maidan, Bombay</li>
+          <li><strong>Arrests:</strong> August 9 — Gandhi + Nehru + Patel + ALL major Congress leaders arrested</li>
+          <li><strong>Underground leaders:</strong> Aruna Asaf Ali, Ram Manohar Lohia, Jayaprakash Narayan, Sucheta Kriplani</li>
+          <li><strong>Parallel Governments:</strong> Satara (Maharashtra), Tamluk (Bengal), Midnapore</li>
+          <li><strong>Ballia (UP):</strong> Chittu Pandey declared "Azad Ballia" — parallel government Sep 1942</li>
+          <li><strong>Muslim League response:</strong> Did NOT join — called it "Congress war"</li>
+          <li><strong>British response:</strong> Harshest repression — 100,000+ arrests; many killed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="up-section">
+      <div class="up-title">🗺️ UP ANGLE — Gandhi's Movements &amp; UP Revolutionary Heroes</div>
+      <ul>
+        <li><strong>Chauri Chaura (Feb 4, 1922, Gorakhpur, UP):</strong> Protestors burned police station; 22 policemen killed. Gandhi immediately withdrew NCM. C.R. Das and Motilal Nehru (UP's own) opposed withdrawal as a "crime against the nation."</li>
+        <li><strong>Chandra Shekhar Azad (born Bhavra, MP — active in UP):</strong> Led HSRA with Bhagat Singh. Died Feb 27, 1931 at Alfred Park, Allahabad (now Azad Park, Prayagraj, UP). "Main azad hun, azad rahunga." Shot himself with last bullet at age 24.</li>
+        <li><strong>Ram Prasad Bismil (Shahjahanpur, UP):</strong> Led Kakori Train Action 1925 (near Lucknow, UP). Executed Dec 19, 1926. Poet — "Sarfaroshi ki tamanna ab hamare dil mein hai." Born Shahjahanpur, UP.</li>
+        <li><strong>Ashfaqullah Khan (Shahjahanpur, UP):</strong> Bismil's close friend and fellow HRAC revolutionary. Also from Shahjahanpur, UP. Executed Nov 19, 1927 at Faizabad. Hindu-Muslim unity symbol.</li>
+        <li><strong>Kakori Conspiracy 1925 (near Lucknow, UP):</strong> HRAC loot British treasury on Lucknow–Saharanpur line near Kakori. Bismil + Ashfaq + Roshan Singh + Rajendra Lahiri executed.</li>
+        <li><strong>Ballia (UP) in Quit India:</strong> Chittu Pandey's "Azad Ballia" government formed briefly in Aug–Sep 1942 — UP's proudest Quit India achievement. The "Baghi Zila" (Rebel District).</li>
+        <li><strong>Mangal Pandey (Nagwa, Ballia, UP):</strong> Born in Ballia. Infantry soldier. Fired at British officer March 29, 1857. Executed April 8, 1857. The "first martyr" of 1857.</li>
+        <li><strong>Non-Cooperation in UP:</strong> UP farmers (particularly in Pratapgarh, Rae Bareli, Faizabad) participated massively. Kisan Sabha (farmers' union) under Baba Ramchandra also linked to NCM.</li>
+      </ul>
+    </div>
+    <div class="trap-section">
+      <div class="trap-title">⚠️ Examiner Traps — Gandhi &amp; Movements</div>
+      <ul>
+        <li><strong>Trap 1:</strong> Dandi March started <strong>March 12</strong>, ended <strong>April 6</strong> = exactly 24 days. Salt law broken on April 6. CDM formally started April 6, not March 12.</li>
+        <li><strong>Trap 2:</strong> Chauri Chaura is in <strong>Gorakhpur</strong> district, not any other UP district. Know the exact district.</li>
+        <li><strong>Trap 3:</strong> Gandhi presided over INC only <strong>ONCE — 1924 Belgaum session</strong>. In 1920 Nagpur, he controlled proceedings but Vijayaraghavachariar presided.</li>
+        <li><strong>Trap 4:</strong> <strong>Vinoba Bhave</strong> was the FIRST individual satyagrahi (1940), NOT Gandhi. Nehru was second. Gandhi did not start it himself.</li>
+        <li><strong>Trap 5:</strong> "Do or Die" speech was at <strong>Gowalia Tank Maidan, Bombay on Aug 8, 1942</strong>. Leaders were arrested the NEXT morning (Aug 9) — not the same day.</li>
+        <li><strong>Trap 6:</strong> Gandhi's FIRST satyagraha in India was <strong>Champaran (1917)</strong>, NOT Kheda or Rowlatt. Champaran = indigo; Kheda = revenue; Rowlatt = law.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== CONSTITUTIONAL ACTS ===== -->
+  <div class="section" id="s-acts">
+    <div class="section-title">Constitutional Acts — 1858 to 1947</div>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Act</th><th>Year</th><th>Key Features</th><th>What It Introduced First</th></tr>
+        <tr><td><strong>GOI Act 1858</strong></td><td>1858</td><td>Crown replaces Company; Secretary of State for India (London); Viceroy; Council of India (15 members)</td><td>Direct Crown rule; end of Company Raj; First Viceroy = Canning</td></tr>
+        <tr><td><strong>Indian Councils Act 1861</strong></td><td>1861</td><td>Portfolio system introduced; Indians in Viceroy's Executive Council (nominated); Legislative councils enlarged; Bombay/Madras councils restored</td><td>First Indians in Viceroy's Executive Council</td></tr>
+        <tr><td><strong>Indian Councils Act 1892</strong></td><td>1892</td><td>Indirect elections (not direct) to legislative councils; enlarged councils; members could discuss budget</td><td>Indirect representation begins; Dadabhai Naoroji wins British election with this background</td></tr>
+        <tr><td><strong>Morley-Minto Reforms (ICA 1909)</strong></td><td>1909</td><td>Separate electorate for Muslims (communal representation); Indians in Executive Councils; enlarged councils; Satyendra Prasad Sinha first Indian in Viceroy's Executive Council</td><td>Separate electorates — "sowed seeds of Partition"</td></tr>
+        <tr><td><strong>Montagu-Chelmsford Reforms (GOI Act 1919)</strong></td><td>1919</td><td>Dyarchy in provinces; bicameral central legislature (Council of State + Legislative Assembly); direct elections; franchise extended to 10%; Public Service Commission</td><td>Dyarchy; bicameral legislature; direct elections; responsible govt in provinces (partial)</td></tr>
+        <tr><td><strong>Government of India Act 1935</strong></td><td>1935</td><td>Provincial autonomy (Dyarchy ends in provinces); All-India Federation proposed (never started); Federal Court; RBI; FPSC; franchise to 30%; Burma separated from India</td><td>Provincial autonomy; Federal Court (precursor to Supreme Court); Basis of Indian Constitution 1950</td></tr>
+        <tr><td><strong>Indian Independence Act 1947</strong></td><td>1947</td><td>India and Pakistan independent dominions; Partition of Punjab and Bengal; Boundary Commission (Radcliffe); Governor-Generals; lapse of paramountcy over princes</td><td>Independence; Partition; Dominion status initially for both countries</td></tr>
+      </table>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <div class="card-title">📄 GOI Act 1919 — Dyarchy Details</div>
+        <ul>
+          <li><strong>Dyarchy = Dual Government</strong> in provinces (NOT at Centre)</li>
+          <li><strong>Transferred subjects:</strong> Education, agriculture, health, local government — given to Indian ministers responsible to legislature</li>
+          <li><strong>Reserved subjects:</strong> Finance, law and order, irrigation — retained by Governor alone</li>
+          <li><strong>Central Legislature:</strong> Bicameral — Council of State (upper, 60 members) + Legislative Assembly (lower, 145 members)</li>
+          <li><strong>Franchise:</strong> ~10% of adult population (property-based)</li>
+          <li><strong>Simon Commission 1927:</strong> Appointed to review this Act's working; all-British = "Simon Go Back" protests</li>
+          <li>Diarchy failed practically — reserved subjects blocked transferred ones</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">📄 GOI Act 1935 — Most Important Act</div>
+        <ul>
+          <li>Longest act in British parliamentary history — <strong>321 sections + 10 schedules</strong></li>
+          <li><strong>Provincial Autonomy:</strong> Ministers responsible to legislature — Dyarchy ENDED in provinces</li>
+          <li><strong>All-India Federation:</strong> Proposed but <strong>NEVER implemented</strong> — princes didn't accede</li>
+          <li><strong>Dyarchy at Centre:</strong> Also proposed but <strong>NEVER implemented</strong></li>
+          <li><strong>Federal Court:</strong> Established — became Supreme Court in 1950</li>
+          <li><strong>Franchise:</strong> Extended to 30% of population</li>
+          <li><strong>1937 Elections:</strong> Congress won 7 out of 11 provinces including UP</li>
+          <li><strong>UP:</strong> Govind Ballabh Pant became first Congress CM of United Provinces</li>
+          <li>About 250 provisions of India's 1950 Constitution drawn from this Act</li>
+        </ul>
+      </div>
+    </div>
+    <div class="up-section">
+      <div class="up-title">🗺️ UP ANGLE — Constitutional Acts</div>
+      <ul>
+        <li><strong>GOI Act 1919:</strong> UP got Provincial Legislative Council. UP political activity increased dramatically. Many UP leaders elected to councils initially to reform from within.</li>
+        <li><strong>GOI Act 1935:</strong> Congress won majority in UP in 1937 elections. <strong>Govind Ballabh Pant</strong> became first Congress Chief Minister of United Provinces (UP). Congress formed government in 7 provinces.</li>
+        <li><strong>Congress govts resigned 1939:</strong> All Congress provincial governments including UP resigned on Sept 22, 1939 when Britain declared India at war with Germany without consulting Indians. Jinnah celebrated.</li>
+        <li><strong>Lucknow Pact 1916:</strong> Influenced provisions of Morley-Minto Act regarding Muslim representation — negotiated in Lucknow (UP). INC accepted separate electorates in exchange for Hindu-Muslim unity.</li>
+        <li><strong>Nehru Report 1928:</strong> Drafted by Motilal Nehru (Allahabad, UP) as an alternative to British-imposed constitution. Proposed dominion status + fundamental rights + residual powers with Centre.</li>
+      </ul>
+    </div>
+    <div class="trap-section">
+      <div class="trap-title">⚠️ Examiner Traps — Constitutional Acts</div>
+      <ul>
+        <li><strong>Trap 1:</strong> GOI Act 1935 proposed All-India Federation but it <strong>NEVER came into operation</strong> — princes did not accede. Don't say it was implemented.</li>
+        <li><strong>Trap 2:</strong> Dyarchy was introduced in <strong>PROVINCES</strong> by 1919 Act, and <strong>PROPOSED at Centre</strong> by 1935 Act (but never implemented). Two different things.</li>
+        <li><strong>Trap 3:</strong> Morley = Secretary of State; Minto = Viceroy → 1909 Act. Montagu = SOS; Chelmsford = Viceroy → 1919 Act. Don't mix up the pairs.</li>
+        <li><strong>Trap 4:</strong> <strong>Federal Court</strong> was created by <strong>1935 Act</strong>, NOT 1919 Act. Supreme Court came in 1950 under Indian Constitution.</li>
+        <li><strong>Trap 5:</strong> Rowlatt Act (1919) is DIFFERENT from GOI Act 1919. Rowlatt = detention without trial (police power). GOI 1919 = constitutional reforms (Montagu-Chelmsford). Both in same year!</li>
+        <li><strong>Trap 6:</strong> The FIRST Indian in Viceroy's Executive Council was <strong>Satyendra Prasad Sinha</strong> — appointed under Morley-Minto 1909, NOT 1919 Act.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== INDEPENDENCE 1947 ===== -->
+  <div class="section" id="s-independence">
+    <div class="section-title">Independence &amp; Partition — Road to 1947</div>
+    <div class="timeline">
+      <div class="te">
+        <div class="te-year">March 1940 — Pakistan Resolution (Lahore Resolution)</div>
+        <div class="te-text">Muslim League demands separate Muslim "states" (PLURAL in original resolution — not "state"). The word "Pakistan" was NOT in the original resolution. Chaudhary Rahmat Ali had coined "Pakistan" in 1933.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1942 — Cripps Mission (Sir Stafford Cripps)</div>
+        <div class="te-text">British offer dominion status AFTER WWII. Congress rejects. Gandhi calls it "a post-dated cheque on a failing bank." Hindu-Muslim deadlock on Constituent Assembly composition.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1945 — Simla Conference (Wavell Plan)</div>
+        <div class="te-text">Wavell Plan — executive council with equal Hindu-Muslim members. Jinnah insists ONLY Muslim League can represent Muslims (not Congress Muslims). Conference collapses.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1945–46 — INA Trials</div>
+        <div class="te-text">Bhulabhai Desai + Nehru + Tej Bahadur Sapru defend INA soldiers. Public sympathy for INA soldiers surges. British realize: Indian army no longer reliable base for empire.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">Feb 1946 — Royal Indian Navy Mutiny</div>
+        <div class="te-text">78 ships + 20,000 ratings mutiny in Bombay. Spread to Karachi, Calcutta. Gandhi calls it "dastardly act" initially. British deeply alarmed — accelerate independence timeline.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">1946 — Cabinet Mission Plan (May)</div>
+        <div class="te-text">Cripps + A.V. Alexander + Lord Lawrence. 3-tier federation proposed: Centre (defence + foreign) + Provincial Groups (A = Hindu-majority; B = Muslim NW; C = Bengal+Assam) + Provinces. Congress objects to compulsory groupings. Plan collapses.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">August 16, 1946 — Direct Action Day</div>
+        <div class="te-text">Jinnah declares Direct Action Day. "Great Calcutta Killings" — 5,000+ dead. Communal violence spreads to Noakhali, Bihar, Garmukteshwar (UP). Worst communal violence in India's history.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">1946–47 — Interim Government <span class="te-up-tag">UP</span></div>
+        <div class="te-text">Jawaharlal Nehru (born Allahabad, UP) heads Interim Government as Vice-President of Viceroy's Executive Council. Muslim League joins but obstructs from within. Nehru = effective PM of India.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">June 3, 1947 — Mountbatten Plan (3rd June Plan)</div>
+        <div class="te-text">Also called "Partition Plan." Partition accepted by both INC and Muslim League. Punjab and Bengal to be divided. Plebiscite for NWFP and Sylhet (Assam). Princely states free to accede.</div>
+      </div>
+      <div class="te">
+        <div class="te-year">July 1947 — Indian Independence Act passed by British Parliament</div>
+        <div class="te-text">Two dominions: India and Pakistan. Boundary Commission under Sir Cyril Radcliffe (had NEVER visited India!). India's Independence date moved up from June 1948 to August 15, 1947.</div>
+      </div>
+      <div class="te up">
+        <div class="te-year">August 14–15, 1947 — Independence <span class="te-up-tag">HISTORIC</span></div>
+        <div class="te-text">Pakistan: August 14 (Karachi). India: August 15 (midnight, New Delhi). Nehru's "Tryst with Destiny" speech. Mountbatten = Last Viceroy + First Governor-General of free India. Radcliffe Award announced August 17 (2 days AFTER independence).</div>
+      </div>
+    </div>
+    <div class="trap-section">
+      <div class="trap-title">⚠️ Examiner Traps — 1947 Independence</div>
+      <ul>
+        <li><strong>Trap 1:</strong> Mountbatten was the <strong>LAST Viceroy</strong> AND became the <strong>First Governor-General</strong> of independent India. These are two different constitutional roles.</li>
+        <li><strong>Trap 2:</strong> C. Rajagopalachari (Rajaji) was the <strong>LAST Governor-General of India</strong> AND the <strong>First INDIAN Governor-General</strong> — both are correct descriptions. He took over from Mountbatten in June 1948.</li>
+        <li><strong>Trap 3:</strong> Radcliffe had <strong>NEVER visited India</strong> before drawing the partition line. Radcliffe Award was announced on <strong>August 17</strong> — two days after independence. Both countries became independent without knowing their exact boundaries!</li>
+        <li><strong>Trap 4:</strong> Lahore Resolution 1940 demanded "Independent States" (<strong>PLURAL</strong>) — not a single Pakistan. The word "Pakistan" was NOT in the original Lahore Resolution text.</li>
+        <li><strong>Trap 5:</strong> Events of 1911: Partition of Bengal revoked AND capital shifted to Delhi — <strong>BOTH in same year</strong>. Confirmed UPPSC 2025 Q3. Don't put Lucknow Pact (1916) in 1911.</li>
+        <li><strong>Trap 6:</strong> India became independent on <strong>August 15</strong>; Constitution adopted <strong>November 26, 1949</strong>; Constitution came into effect <strong>January 26, 1950</strong> (Republic Day). Three different dates — don't confuse.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===== MCQ ===== -->
+  <div class="section" id="s-mcq">
+    <div class="section-title">20 UPPSC-Level MCQs — Modern India &amp; Freedom Movement</div>
+
+    <div class="score-bar">
+      <span>Score: <span class="score-val" id="score-val">0</span> / <span id="total-done">0</span></span>
+      <span id="score-msg">Click any option to begin answering</span>
+    </div>
+
+    <!-- Q1 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q1 — Battle Chronology (PYQ Style 2025)</div>
+      <div class="mcq-text">Arrange the following in correct chronological order:<br>1. Battle of Plassey &nbsp; 2. Battle of Buxar &nbsp; 3. Subsidiary Alliance begins &nbsp; 4. Doctrine of Lapse</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q1')">a) 2, 1, 4, 3</button>
+        <button class="opt" onclick="ans(this,'correct','q1')">b) 1, 2, 3, 4</button>
+        <button class="opt" onclick="ans(this,'wrong','q1')">c) 1, 3, 2, 4</button>
+        <button class="opt" onclick="ans(this,'wrong','q1')">d) 2, 1, 3, 4</button>
+      </div>
+      <div class="mcq-exp" id="exp-q1">✅ <strong>Correct: (b) 1, 2, 3, 4</strong> — Plassey (1757) → Buxar (1764) → Subsidiary Alliance begins with Hyderabad (1798, Wellesley) → Doctrine of Lapse (1848–56, Dalhousie). Remember the chronology of British expansion policies.</div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q2 — Governor-Generals Match (Confirmed PYQ 2025 Q40)</div>
+      <div class="mcq-text">Match correctly: A. Lord Dalhousie — B. Lord Curzon — C. Lord William Bentinck — D. Lord Cornwallis with: 1. Permanent Settlement  2. Prohibition of Sati  3. Partition of Bengal  4. Doctrine of Lapse</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q2')">a) A-2, B-3, C-4, D-1</button>
+        <button class="opt" onclick="ans(this,'correct','q2')">b) A-4, B-3, C-2, D-1</button>
+        <button class="opt" onclick="ans(this,'wrong','q2')">c) A-3, B-4, C-1, D-2</button>
+        <button class="opt" onclick="ans(this,'wrong','q2')">d) A-1, B-2, C-3, D-4</button>
+      </div>
+      <div class="mcq-exp" id="exp-q2">✅ <strong>Correct: (b) A-4, B-3, C-2, D-1</strong> — Dalhousie=Doctrine of Lapse (1848–56); Curzon=Partition of Bengal (1905); Bentinck=Sati abolished (1829); Cornwallis=Permanent Settlement (1793). This EXACT question appeared in UPPSC 2025 paper Q40!</div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q3 — Jallianwala Bagh (Confirmed PYQ 2025 Q135)</div>
+      <div class="mcq-text">Who among the following resigned from the Viceroy's Executive Council, saddened by the Jallianwala Bagh Massacre?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'correct','q3')">a) Chettur Sankaran Nair</button>
+        <button class="opt" onclick="ans(this,'wrong','q3')">b) Muhammad Shafi</button>
+        <button class="opt" onclick="ans(this,'wrong','q3')">c) Ishwari Prasad</button>
+        <button class="opt" onclick="ans(this,'wrong','q3')">d) Iqbal Narain Gurtu</button>
+      </div>
+      <div class="mcq-exp" id="exp-q3">✅ <strong>Correct: (a) Chettur Sankaran Nair</strong> — He resigned from the Viceroy's Executive Council in protest against Jallianwala Bagh Massacre (April 13, 1919). He later wrote "Gandhi and Anarchy." This appeared DIRECTLY in UPPSC 2025 paper!</div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q4 — 1857 Revolt: Official Start Point (UP Critical)</div>
+      <div class="mcq-text">Where did the 1857 revolt formally begin on May 10, 1857?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q4')">a) Delhi</button>
+        <button class="opt" onclick="ans(this,'wrong','q4')">b) Lucknow</button>
+        <button class="opt" onclick="ans(this,'correct','q4')">c) Meerut (UP)</button>
+        <button class="opt" onclick="ans(this,'wrong','q4')">d) Barrackpore</button>
+      </div>
+      <div class="mcq-exp" id="exp-q4">✅ <strong>Correct: (c) Meerut (UP)</strong> — May 10, 1857. Mangal Pandey's incident was at Barrackpore on March 29 — different event! Meerut sepoys mutinied, freed imprisoned colleagues, and marched to Delhi. Meerut = May 10 = official start of 1857 revolt.</div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q5 — 1857: Lucknow Leader (UP)</div>
+      <div class="mcq-text">Which UP leader declared herself "Regent of Awadh" during the 1857 revolt and led resistance in Lucknow?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q5')">a) Rani Laxmibai</button>
+        <button class="opt" onclick="ans(this,'correct','q5')">b) Begum Hazrat Mahal</button>
+        <button class="opt" onclick="ans(this,'wrong','q5')">c) Rani Avantibai</button>
+        <button class="opt" onclick="ans(this,'wrong','q5')">d) Azizun Bai</button>
+      </div>
+      <div class="mcq-exp" id="exp-q5">✅ <strong>Correct: (b) Begum Hazrat Mahal</strong> — wife of exiled Nawab Wajid Ali Shah. Declared son Birjis Qadr as Nawab; herself as Regent. Led fierce resistance in Lucknow. After British retook Lucknow, she fled to Nepal and died there in 1879. Rani Laxmibai led Jhansi (also UP).</div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q6 — Satyashodhak Samaj (Confirmed PYQ 2022 Q84)</div>
+      <div class="mcq-text">Who founded the Satyashodhak Samaj with primary emphasis on seeking truth and fighting caste discrimination?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q6')">a) Tarabai Shinde</button>
+        <button class="opt" onclick="ans(this,'wrong','q6')">b) M.G. Ranade</button>
+        <button class="opt" onclick="ans(this,'correct','q6')">c) Jyotiba Phule</button>
+        <button class="opt" onclick="ans(this,'wrong','q6')">d) Raja Ram Mohan Roy</button>
+      </div>
+      <div class="mcq-exp" id="exp-q6">✅ <strong>Correct: (c) Jyotiba Phule</strong> — founded Satyashodhak Samaj in 1873 in Pune to liberate backward castes from Brahmin domination. Also opened schools for lower caste women and girls. This question appeared DIRECTLY in UPPSC 2022 paper (Q84)!</div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q7 — Lucknow Pact 1916 (UP Critical)</div>
+      <div class="mcq-text">The famous Lucknow Pact of 1916 between INC and Muslim League was primarily engineered by which pair of leaders?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q7')">a) Gandhi and Jinnah</button>
+        <button class="opt" onclick="ans(this,'correct','q7')">b) Tilak and Jinnah</button>
+        <button class="opt" onclick="ans(this,'wrong','q7')">c) Nehru and Jinnah</button>
+        <button class="opt" onclick="ans(this,'wrong','q7')">d) Gokhale and Aga Khan</button>
+      </div>
+      <div class="mcq-exp" id="exp-q7">✅ <strong>Correct: (b) Tilak and Jinnah</strong> — The Lucknow Pact was engineered by Bal Gangadhar Tilak (INC Extremists) and M.A. Jinnah (Muslim League). INC accepted separate Muslim electorates in exchange for Hindu-Muslim unity. It was signed in Lucknow, UP — highest significance for UP history.</div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q8 — Chauri Chaura (UP District — Critical)</div>
+      <div class="mcq-text">Chauri Chaura incident, which led Gandhi to withdraw the Non-Cooperation Movement, occurred in which district of UP?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q8')">a) Lucknow</button>
+        <button class="opt" onclick="ans(this,'wrong','q8')">b) Allahabad</button>
+        <button class="opt" onclick="ans(this,'correct','q8')">c) Gorakhpur</button>
+        <button class="opt" onclick="ans(this,'wrong','q8')">d) Agra</button>
+      </div>
+      <div class="mcq-exp" id="exp-q8">✅ <strong>Correct: (c) Gorakhpur</strong> — February 4, 1922. Protestors burned the police station; 22 policemen were killed. Gandhi immediately withdrew NCM citing non-violence principle. C.R. Das and Motilal Nehru disagreed. Chauri Chaura village is in Gorakhpur district, UP.</div>
+    </div>
+
+    <!-- Q9 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q9 — Morley-Minto Reforms 1909</div>
+      <div class="mcq-text">Which feature was introduced by the Morley-Minto Reforms (Indian Councils Act 1909) that is often described as "sowing seeds of partition"?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q9')">a) Dyarchy in provinces</button>
+        <button class="opt" onclick="ans(this,'correct','q9')">b) Separate electorate for Muslims</button>
+        <button class="opt" onclick="ans(this,'wrong','q9')">c) Provincial autonomy</button>
+        <button class="opt" onclick="ans(this,'wrong','q9')">d) Bicameral legislature at Centre</button>
+      </div>
+      <div class="mcq-exp" id="exp-q9">✅ <strong>Correct: (b) Separate electorate for Muslims</strong> — Morley-Minto 1909 gave Muslims separate constituencies. Dyarchy = 1919 Act. Provincial Autonomy = 1935 Act. Bicameral legislature = 1919 Act. This communal representation ultimately led to Pakistan's creation.</div>
+    </div>
+
+    <!-- Q10 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q10 — Dandi March Duration</div>
+      <div class="mcq-text">What was the exact duration of Gandhi's Dandi March (from Sabarmati Ashram to Dandi)?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q10')">a) 30 days</button>
+        <button class="opt" onclick="ans(this,'correct','q10')">b) 24 days</button>
+        <button class="opt" onclick="ans(this,'wrong','q10')">c) 21 days</button>
+        <button class="opt" onclick="ans(this,'wrong','q10')">d) 18 days</button>
+      </div>
+      <div class="mcq-exp" id="exp-q10">✅ <strong>Correct: (b) 24 days</strong> — March 12 to April 6, 1930 = exactly 24 days. Distance: ~241 miles (385 km). 78 initial followers. Gandhi broke salt law by picking salt at Dandi, Gujarat coast, on April 6, 1930. This formally started the Civil Disobedience Movement.</div>
+    </div>
+
+    <!-- Q11 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q11 — Events of 1911 (Confirmed PYQ 2025)</div>
+      <div class="mcq-text">Which of the following events took place in the year 1911?<br>1. Partition of Bengal revoked &nbsp; 2. Transfer of capital from Calcutta to Delhi &nbsp; 3. Lucknow Pact between Congress and Muslim League</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'correct','q11')">a) 1 and 2 only</button>
+        <button class="opt" onclick="ans(this,'wrong','q11')">b) Only 3</button>
+        <button class="opt" onclick="ans(this,'wrong','q11')">c) 2 and 3</button>
+        <button class="opt" onclick="ans(this,'wrong','q11')">d) Only 1</button>
+      </div>
+      <div class="mcq-exp" id="exp-q11">✅ <strong>Correct: (a) 1 and 2</strong> — Both Partition of Bengal revocation AND capital transfer from Calcutta to Delhi happened in 1911 during Delhi Durbar when King George V visited India. Lucknow Pact was in 1916. This EXACT question appeared in UPPSC 2025!</div>
+    </div>
+
+    <!-- Q12 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q12 — Quit India: Ballia UP</div>
+      <div class="mcq-text">During the Quit India Movement (1942), which leader declared a parallel government ("Azad Ballia") in Ballia district of UP?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q12')">a) Jayaprakash Narayan</button>
+        <button class="opt" onclick="ans(this,'wrong','q12')">b) Ram Manohar Lohia</button>
+        <button class="opt" onclick="ans(this,'correct','q12')">c) Chittu Pandey</button>
+        <button class="opt" onclick="ans(this,'wrong','q12')">d) Aruna Asaf Ali</button>
+      </div>
+      <div class="mcq-exp" id="exp-q12">✅ <strong>Correct: (c) Chittu Pandey</strong> — declared "Azad Ballia" (Free Ballia) in August–September 1942. Ballia (UP) briefly became free from British rule. JP Narayan was underground revolutionary nationally; Aruna Asaf Ali hoisted Congress flag at Gowalia Tank Bombay; Lohia was underground press organizer.</div>
+    </div>
+
+    <!-- Q13 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q13 — Kakori Action: Ram Prasad Bismil (UP)</div>
+      <div class="mcq-text">Ram Prasad Bismil, who led the Kakori Train Action (1925), was born in which district of UP?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q13')">a) Allahabad</button>
+        <button class="opt" onclick="ans(this,'correct','q13')">b) Shahjahanpur</button>
+        <button class="opt" onclick="ans(this,'wrong','q13')">c) Gorakhpur</button>
+        <button class="opt" onclick="ans(this,'wrong','q13')">d) Ballia</button>
+      </div>
+      <div class="mcq-exp" id="exp-q13">✅ <strong>Correct: (b) Shahjahanpur</strong> — Ram Prasad Bismil was born in Shahjahanpur (UP). His closest revolutionary friend Ashfaqullah Khan was also from Shahjahanpur. Bismil executed December 19, 1926 at Gorakhpur Jail. Ashfaq executed November 19, 1927 at Faizabad. Wrote "Sarfaroshi ki tamanna."</div>
+    </div>
+
+    <!-- Q14 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q14 — Chandra Shekhar Azad's Martyrdom (UP)</div>
+      <div class="mcq-text">Chandra Shekhar Azad died at which location in UP on February 27, 1931?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q14')">a) Lucknow Park</button>
+        <button class="opt" onclick="ans(this,'correct','q14')">b) Alfred Park, Allahabad (now Azad Park)</button>
+        <button class="opt" onclick="ans(this,'wrong','q14')">c) Jhansi Fort</button>
+        <button class="opt" onclick="ans(this,'wrong','q14')">d) Banaras</button>
+      </div>
+      <div class="mcq-exp" id="exp-q14">✅ <strong>Correct: (b) Alfred Park, Allahabad</strong> — Now Chandrashekhar Azad Park in Prayagraj, UP. Azad was cornered by British police. True to his oath "I will never be caught alive," he shot himself with his last bullet on Feb 27, 1931. Age 24. The park was renamed in his honor.</div>
+    </div>
+
+    <!-- Q15 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q15 — Aligarh Movement (UP)</div>
+      <div class="mcq-text">The Muhammadan Anglo-Oriental College at Aligarh (UP), which became Aligarh Muslim University in 1920, was founded by:</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q15')">a) Aga Khan</button>
+        <button class="opt" onclick="ans(this,'correct','q15')">b) Sir Syed Ahmad Khan</button>
+        <button class="opt" onclick="ans(this,'wrong','q15')">c) Nawab Salimullah</button>
+        <button class="opt" onclick="ans(this,'wrong','q15')">d) Muhammad Ali Jauhar</button>
+      </div>
+      <div class="mcq-exp" id="exp-q15">✅ <strong>Correct: (b) Sir Syed Ahmad Khan</strong> — founded MAO College in 1875 at Aligarh (UP). He believed Muslims needed modern (Western + scientific) education. Also founded the "Aligarh Scientific Society" earlier. The college became AMU in 1920. Nawab Salimullah founded Muslim League in Dhaka 1906.</div>
+    </div>
+
+    <!-- Q16 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q16 — GOI Act 1935 — Never Implemented Feature</div>
+      <div class="mcq-text">Which major feature of the Government of India Act 1935 was proposed but NEVER actually came into operation?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q16')">a) Provincial Autonomy</button>
+        <button class="opt" onclick="ans(this,'wrong','q16')">b) Establishment of Federal Court</button>
+        <button class="opt" onclick="ans(this,'correct','q16')">c) All-India Federation</button>
+        <button class="opt" onclick="ans(this,'wrong','q16')">d) Separation of Burma from India</button>
+      </div>
+      <div class="mcq-exp" id="exp-q16">✅ <strong>Correct: (c) All-India Federation</strong> — was proposed to include both British India provinces AND princely states. However, the required number of princely states did not accede, so it never operated. Provincial Autonomy DID work (1937 elections). Federal Court was established. Burma separation happened.</div>
+    </div>
+
+    <!-- Q17 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q17 — Radcliffe Award Timing (Critical Trap)</div>
+      <div class="mcq-text">The Radcliffe Line (boundary between India and Pakistan) was officially announced on which date — relative to Indian independence?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q17')">a) On August 15 (same day as independence)</button>
+        <button class="opt" onclick="ans(this,'wrong','q17')">b) On August 14 (one day before)</button>
+        <button class="opt" onclick="ans(this,'correct','q17')">c) On August 17 (two days after independence)</button>
+        <button class="opt" onclick="ans(this,'wrong','q17')">d) On August 10 (five days before)</button>
+      </div>
+      <div class="mcq-exp" id="exp-q17">✅ <strong>Correct: (c) August 17</strong> — two days AFTER independence. India and Pakistan became independent without knowing their exact boundaries — showing how hurried the partition was. Sir Cyril Radcliffe had NEVER visited India before drawing the boundary and left immediately after.</div>
+    </div>
+
+    <!-- Q18 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q18 — First Governor-General of All India (Important Trap)</div>
+      <div class="mcq-text">Who was the first Governor-General of ALL India (not just Bengal), appointed under the Charter Act 1833?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q18')">a) Lord Cornwallis</button>
+        <button class="opt" onclick="ans(this,'wrong','q18')">b) Warren Hastings</button>
+        <button class="opt" onclick="ans(this,'correct','q18')">c) Lord William Bentinck</button>
+        <button class="opt" onclick="ans(this,'wrong','q18')">d) Lord Dalhousie</button>
+      </div>
+      <div class="mcq-exp" id="exp-q18">✅ <strong>Correct: (c) Lord William Bentinck</strong> — Charter Act 1833 redesignated "Governor-General of Bengal" as "Governor-General of India." Warren Hastings was first Governor-General of Bengal only. Bentinck also abolished Sati (1829) and introduced English education (1835). Called "most liberal Governor-General."</div>
+    </div>
+
+    <!-- Q19 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q19 — Poorna Swaraj Resolution (Nehru)</div>
+      <div class="mcq-text">At which INC session was the "Poorna Swaraj" (complete independence) resolution passed and January 26 declared as Independence Day?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q19')">a) Nagpur 1920</button>
+        <button class="opt" onclick="ans(this,'wrong','q19')">b) Calcutta 1928</button>
+        <button class="opt" onclick="ans(this,'correct','q19')">c) Lahore 1929</button>
+        <button class="opt" onclick="ans(this,'wrong','q19')">d) Karachi 1931</button>
+      </div>
+      <div class="mcq-exp" id="exp-q19">✅ <strong>Correct: (c) Lahore 1929</strong> — Jawaharlal Nehru presided. "Poorna Swaraj" resolution passed. January 26, 1930 celebrated as Independence Day (first time). Later January 26, 1950 became Republic Day. Calcutta 1928 = Nehru Report; Nagpur 1920 = NCM; Karachi 1931 = Fundamental Rights + Gandhi-Irwin ratification.</div>
+    </div>
+
+    <!-- Q20 -->
+    <div class="mcq-q">
+      <div class="mcq-num">Q20 — Land Revenue Systems (UP Specific)</div>
+      <div class="mcq-text">Which land revenue system was implemented in Uttar Pradesh (United Provinces)?</div>
+      <div class="mcq-opts">
+        <button class="opt" onclick="ans(this,'wrong','q20')">a) Permanent Settlement</button>
+        <button class="opt" onclick="ans(this,'wrong','q20')">b) Ryotwari System</button>
+        <button class="opt" onclick="ans(this,'correct','q20')">c) Mahalwari System</button>
+        <button class="opt" onclick="ans(this,'wrong','q20')">d) Zamindari Settlement</button>
+      </div>
+      <div class="mcq-exp" id="exp-q20">✅ <strong>Correct: (c) Mahalwari System</strong> — introduced by Holt Mackenzie (1822) in UP (NW Provinces), Punjab, and Madhya Pradesh. Village community (mahal) collectively responsible for revenue. Permanent Settlement = Bengal/Bihar/Orissa only. Ryotwari = South India + Bombay. This UP distinction frequently appears in UPPSC!</div>
+    </div>
+
+    <div id="final-score" class="final-score">
+      <span id="final-text"></span>
+      <p id="final-msg"></p>
+    </div>
+  </div>
+
+  <div class="footer">
+    Modern India &amp; Freedom Movement — UPPSC 2026 | SDM Preparation | Created with comprehensive PYQ analysis 2018–2025 | 🇮🇳 Jai Hind
+  </div>
+</div>
+
+<script>
+function showTab(t, btn) {
+  document.querySelectorAll('.tab').forEach(e => e.classList.remove('active'));
+  document.querySelectorAll('.section').forEach(e => e.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('s-' + t).classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+var answered = {}, correct = 0, total = 20;
+
+function ans(btn, type, qid) {
+  if (answered[qid]) return;
+  answered[qid] = true;
+
+  var opts = btn.parentElement.querySelectorAll('.opt');
+  opts.forEach(function(o) { o.disabled = true; });
+  btn.classList.add(type);
+  if (type === 'correct') correct++;
+
+  var expEl = document.getElementById('exp-' + qid);
+  if (expEl) expEl.classList.add('show');
+
+  var done = Object.keys(answered).length;
+  document.getElementById('score-val').textContent = correct;
+  document.getElementById('total-done').textContent = done;
+  var pct = Math.round(correct / done * 100);
+  document.getElementById('score-msg').textContent = pct + '% correct so far (' + done + '/' + total + ' answered)';
+
+  if (done === total) {
+    var finalEl = document.getElementById('final-score');
+    finalEl.style.display = 'block';
+    var totalPct = Math.round(correct / total * 100);
+    document.getElementById('final-text').textContent = '🏆 Final Score: ' + correct + ' / ' + total + ' (' + totalPct + '%)';
+    var msg = '';
+    if (totalPct >= 85) msg = 'Excellent! SDM-level preparation. You are on track for Top 10 rank.';
+    else if (totalPct >= 70) msg = 'Good performance! Review the missed questions and their explanations carefully.';
+    else if (totalPct >= 50) msg = 'Average — revisit the notes above, especially the Examiner Traps sections.';
+    else msg = 'Keep studying! Go through the Timeline and Governor-Viceroys tabs again.';
+    document.getElementById('final-msg').textContent = msg;
+    finalEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+</script>
+</body>
+</html>
